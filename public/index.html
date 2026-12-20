@@ -2,25 +2,69 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0d1117" />
+    <title>Colin McIntyre | Full-stack engineer · React, React Native, Node.js, AWS</title>
     <meta
       name="description"
-      content="Colin McIntyre - Full-Stack Developer Portfolio. React, Node.js, Python, and more."
+      content="Colin McIntyre, full-stack engineer in Toledo, OH. Sole engineer and CTO at Vital Hive (React Native, NestJS, AWS) and front-end engineer at ReleConnect."
     />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="canonical" href="https://colinmac.netlify.app/" />
+
+    <!-- Link previews (LinkedIn, Slack, email). These crawlers don't run JS, so every
+         route shares these tags; usePageMeta updates title/description for Google. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Colin McIntyre" />
+    <meta property="og:title" content="Colin McIntyre | Full-stack engineer" />
+    <meta
+      property="og:description"
+      content="Full-stack engineer: React, React Native, TypeScript, Node.js, AWS. Sole engineer and CTO at Vital Hive. Toledo, OH, open to Columbus or remote."
+    />
+    <meta property="og:url" content="https://colinmac.netlify.app/" />
+    <meta property="og:image" content="https://colinmac.netlify.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Colin McIntyre, full-stack engineer. React, React Native, TypeScript, Node.js, AWS." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Colin McIntyre | Full-stack engineer" />
+    <meta
+      name="twitter:description"
+      content="Full-stack engineer: React, React Native, TypeScript, Node.js, AWS. Sole engineer and CTO at Vital Hive."
+    />
+    <meta name="twitter:image" content="https://colinmac.netlify.app/og-image.png" />
+
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <title>Colin McIntyre | Full-Stack Developer</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Colin McIntyre",
+        "jobTitle": "Full-stack software engineer",
+        "url": "https://colinmac.netlify.app/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Toledo", "addressRegion": "OH" },
+        "alumniOf": "Miami University",
+        "sameAs": [
+          "https://github.com/colinmcintyre47",
+          "https://www.linkedin.com/in/colin-mcintyre-896b53212"
+        ]
+      }
+    </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>
+      Colin McIntyre, full-stack engineer (React, React Native, TypeScript, Node.js, AWS).
+      GitHub: github.com/colinmcintyre47. This site needs JavaScript.
+    </noscript>
     <div id="root"></div>
   </body>
 </html>
