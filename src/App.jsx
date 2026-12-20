@@ -70,7 +70,7 @@ function Hero() {
             )}
           </span>
         </p>
-        <p className="hero-location">Toledo, OH · open to Columbus or remote</p>
+        <p className="hero-location">Toledo, OH · open to Denver, Columbus, Chicago, or remote</p>
         <div className="hero-cta">
           <ExtLink href={links.resume} className="btn btn-primary">
             <FileIcon size={16} />
@@ -268,7 +268,7 @@ function Contact() {
         id="contact-title"
         label="Contact"
         title="Let's talk"
-        subtitle="I'm looking for full-stack or mobile roles in Columbus or remote. Email is the fastest way to reach me."
+        subtitle="I'm looking for full-stack or mobile roles, ideally in Denver, Columbus, Chicago, or remote. Email is the fastest way to reach me."
       />
       <div className="hero-cta">
         <a href={`mailto:${links.email}`} className="btn btn-primary">
