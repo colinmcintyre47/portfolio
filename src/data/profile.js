@@ -5,7 +5,7 @@
 export const links = {
   email: "colinmac419@gmail.com",
   github: "https://github.com/colinmcintyre47",
-  linkedin: "https://www.linkedin.com/in/colin-mcintyre-896b53212",
+  linkedin: "https://www.linkedin.com/in/colin-m-896b53212/",
   // public/ColinMcIntyre-Resume-v5.pdf is git-ignored (it has a phone number) but still
   // ships in the build. Regenerate it from the .docx whenever the resume changes.
   resume: "/ColinMcIntyre-Resume-v5.pdf",
