@@ -25,3 +25,5 @@ yarn-error.log*
 # local-only
 /_archive
 .claude/settings.local.json
+# resume has a phone number: deploy it, but keep it out of the public repo
+/public/ColinMcIntyre-Resume-*.pdf

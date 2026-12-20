@@ -6,7 +6,8 @@ export const links = {
   email: "colinmac419@gmail.com",
   github: "https://github.com/colinmcintyre47",
   linkedin: "https://www.linkedin.com/in/colin-mcintyre-896b53212",
-  // TODO(Colin): drop ColinMcIntyre-Resume-v5.pdf into /public. Until then this link 404s.
+  // public/ColinMcIntyre-Resume-v5.pdf is git-ignored (it has a phone number) but still
+  // ships in the build. Regenerate it from the .docx whenever the resume changes.
   resume: "/ColinMcIntyre-Resume-v5.pdf",
 };
 
@@ -88,15 +89,18 @@ export const education = {
   date: "May 2024",
 };
 
-// TODO(Colin): check this against the skills section of resume v5 word for word.
+// Matches the Technical Skills section of resume v5 (Dec 2026).
 export const skills = [
-  { group: "Languages", items: ["TypeScript", "JavaScript", "C#", "SQL", "Python", "HTML/CSS"] },
-  { group: "Frontend & Mobile", items: ["React", "React Native", "Expo (EAS)", "Vite", "Tailwind CSS"] },
-  { group: "Backend", items: ["Node.js", "NestJS", "ASP.NET Core", "Entity Framework Core", "Prisma", "REST APIs"] },
+  { group: "Languages", items: ["TypeScript", "JavaScript", "C#", "SQL", "HTML/CSS", "Python"] },
+  { group: "Frontend & Mobile", items: ["React", "React Native", "Expo", "React Context", "Responsive / cross-platform UI"] },
+  {
+    group: "Backend",
+    items: ["Node.js", "NestJS", "Express.js", "ASP.NET Core", "Entity Framework Core", "Prisma", "REST APIs", "JWT", "OAuth 2.0"],
+  },
   { group: "Data", items: ["PostgreSQL", "MySQL"] },
   {
     group: "Cloud & DevOps",
-    items: ["AWS ECS Fargate", "RDS", "ECR", "Amplify", "CloudWatch", "Secrets Manager", "CloudFront", "GitHub Actions", "Auth0"],
+    items: ["AWS ECS Fargate", "RDS", "ECR", "Amplify", "CloudWatch", "Secrets Manager", "CloudFront", "GitHub Actions", "Expo EAS", "Git"],
   },
-  { group: "Testing", items: ["Jest", "xUnit", "Moq"] },
+  { group: "Testing", items: ["Jest", "xUnit", "Moq", "TDD"] },
 ];
