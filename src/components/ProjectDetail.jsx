@@ -151,6 +151,17 @@ export default function ProjectDetail({ slug: slugProp }) {
         </ul>
       </section>
 
+      {project.limitations?.length > 0 && (
+        <section className="detail-section" aria-labelledby="limits">
+          <h2 id="limits" className="detail-section-title">Known limitations</h2>
+          <ul className="feature-list">
+            {project.limitations.map((l) => (
+              <li key={l} className="feature-item">{l}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="detail-section" aria-labelledby="code">
         <h2 id="code" className="detail-section-title">Code excerpt</h2>
         <CodeTabs excerpts={project.code} idBase={project.slug} />
