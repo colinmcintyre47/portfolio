@@ -14,10 +14,9 @@ export const projects = [
       "RunSync connects to your Strava account, pulls your run history, and builds a week-by-week plan for a 5K, 10K, half marathon, or marathon. As you run, it matches each activity to the plan so you can see planned versus actual mileage.",
     role: "Solo project. I designed and built the API, the data model, the plan engine, and the React front end.",
     tech: ["C#", "ASP.NET Core 9", "EF Core", "MySQL", "React 18", "TypeScript", "Vite", "Tailwind CSS", "xUnit", "Moq"],
-    // TODO(Colin): the RunSync README says the API runs on AWS Elastic Beanstalk with the
-    // frontend on Netlify, and the repo has no Dockerfile. Your resume says ECS Fargate behind
-    // an ALB with ECR. Only RDS + Secrets Manager agree, so only those are listed here.
-    // Once you confirm the real setup, update the README and add the rest to this line.
+    // Resume v5 and this page both list only RDS + Secrets Manager. The RunSync README says
+    // the API runs on Elastic Beanstalk with the frontend on Netlify. If it moves to ECS,
+    // update the README first, then this line and the resume.
     deployment: "Production data lives in MySQL on AWS RDS, and secrets come from AWS Secrets Manager.",
     decisions: [
       "Each user brings their own Strava API app. Client secrets are encrypted with AES-256-GCM and never returned by the API.",
